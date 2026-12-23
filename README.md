@@ -8,7 +8,7 @@ Overseas Study is a frontend demonstration project designed to simplify the proc
 
 ## Features
 
-- Browse three overseas education services.
+- Browse six overseas education services.
 - Search services by name.
 - Filter services by category.
 - View detailed service information, pricing, and duration.
