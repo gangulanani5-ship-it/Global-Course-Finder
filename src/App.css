@@ -1,0 +1,538 @@
+
+/* =========================
+   GLOBAL RESET
+========================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f7fb;
+  color: #1e293b;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+
+.navbar {
+  width: 100%;
+  min-height: 70px;
+  padding: 15px 7%;
+  background: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
+}
+
+.nav-logo {
+  color: #2563eb;
+  font-size: 21px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.nav-links a {
+  color: #334155;
+  font-size: 15px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.nav-links a:hover {
+  color: #2563eb;
+}
+
+/* =========================
+   MAIN CONTAINER
+========================= */
+
+.home-container {
+  width: 100%;
+  max-width: 1100px;
+  min-height: 80vh;
+  margin: 30px auto;
+  padding: 0 20px;
+}
+
+/* =========================
+   HEADER / HERO SECTION
+========================= */
+
+.header {
+  width: 100%;
+  padding: 55px 30px;
+  text-align: center;
+  color: white;
+  background: linear-gradient(135deg, #2563eb, #1e40af);
+  border-radius: 16px;
+}
+
+.header h1 {
+  font-size: 34px;
+  margin-bottom: 15px;
+}
+
+.header p {
+  max-width: 650px;
+  margin: auto;
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+/* =========================
+   SEARCH BOX
+========================= */
+
+.search-box {
+  display: flex;
+  align-items: stretch;
+  gap: 12px;
+  max-width: 650px;
+  margin: 28px auto 0;
+}
+
+.search-box input {
+  flex: 1;
+  min-width: 0;
+  padding: 15px 18px;
+  font-size: 15px;
+  font-weight: 400;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  outline: none;
+  background: white;
+  color: #1e293b;
+}
+
+.search-box input::placeholder {
+  font-size: 14px;
+  color: #94a3b8;
+}
+
+.search-box input:focus {
+  border-color: #60a5fa;
+}
+
+.search-box button {
+  padding: 14px 28px;
+  font-size: 15px;
+  font-weight: 600;
+  background: #f59e0b;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  white-space: nowrap;
+}
+
+.search-box button:hover {
+  background: #d97706;
+}
+
+/* =========================
+   CONTENT SECTIONS
+========================= */
+
+.explore-section {
+  padding: 35px 0;
+}
+
+.explore-section h2 {
+  margin-bottom: 22px;
+  color: #1e3a8a;
+  font-size: 24px;
+}
+
+.explore-section h3 {
+  margin: 22px 0 12px;
+  color: #334155;
+  font-size: 18px;
+}
+
+.explore-section p {
+  margin-bottom: 12px;
+  color: #475569;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+.explore-section h4 {
+  margin: 15px 0;
+  color: #1d4ed8;
+}
+
+/* =========================
+   SEARCH INPUTS
+========================= */
+
+.explore-section > input {
+  width: 100%;
+  max-width: 650px;
+  padding: 14px 16px;
+  margin-bottom: 20px;
+  border: 1px solid #cbd5e1;
+  border-radius: 9px;
+  font-size: 15px;
+  outline: none;
+  background: white;
+}
+
+.explore-section > input:focus {
+  border-color: #2563eb;
+}
+
+/* =========================
+   DESTINATION CATEGORIES
+========================= */
+
+.categories {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 20px 0 30px;
+}
+
+.categories button {
+  padding: 10px 20px;
+  border: 1px solid #bfdbfe;
+  border-radius: 25px;
+  background: #eff6ff;
+  color: #1d4ed8;
+  font-size: 14px;
+  font-weight: 600;
+  transition: all 0.2s;
+}
+
+.categories button:hover,
+.categories button.active {
+  background: #2563eb;
+  color: white;
+  border-color: #2563eb;
+}
+
+/* =========================
+   COURSE CARDS
+========================= */
+
+.service-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
+  margin: 25px 0;
+}
+
+.service-card {
+  padding: 25px;
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.service-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+.service-card h3 {
+  margin: 0 0 15px;
+  color: #1e40af;
+  font-size: 19px;
+  line-height: 1.4;
+}
+
+.service-card p {
+  margin: 10px 0;
+  color: #475569;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.service-card h4 {
+  margin: 15px 0;
+  color: #0f766e;
+  font-size: 16px;
+}
+
+/* =========================
+   BUTTONS
+========================= */
+
+.service-card button,
+.request-button {
+  padding: 12px 20px;
+  margin-top: 12px;
+  border: none;
+  border-radius: 8px;
+  background: #2563eb;
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+  transition: background 0.2s;
+}
+
+.service-card button:hover,
+.request-button:hover {
+  background: #1d4ed8;
+}
+
+.request-button {
+  display: inline-block;
+  padding: 13px 24px;
+}
+
+.back-button {
+  display: inline-block;
+  padding: 10px 18px;
+  margin: 12px 10px 12px 0;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #334155;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.back-button:hover {
+  background: #e2e8f0;
+}
+
+.top-back-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  margin: 12px 0;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #334155;
+  font-size: 22px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.top-back-button:hover {
+  background: #e2e8f0;
+}
+
+/* =========================
+   COURSE DETAILS LINKS
+========================= */
+
+.explore-section a {
+  color: #2563eb;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.explore-section a:hover {
+  text-decoration: underline;
+}
+
+/* =========================
+   NO RESULTS
+========================= */
+
+.no-results {
+  grid-column: 1 / -1;
+  padding: 25px;
+  text-align: center;
+  background: white;
+  border-radius: 10px;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+.app-footer {
+  width: 100%;
+  padding: 25px 15px;
+  margin-top: 35px;
+  background: #1e293b;
+  color: #ffffff;
+  text-align: center;
+}
+
+.app-footer p {
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.footer-copy {
+  margin-top: 10px;
+}
+
+/* =========================
+   TABLET RESPONSIVENESS
+========================= */
+
+@media (max-width: 768px) {
+  .navbar {
+    padding: 15px 20px;
+  }
+
+  .nav-links {
+    gap: 15px;
+  }
+
+  .home-container {
+    margin: 20px auto;
+  }
+
+  .header {
+    padding: 40px 20px;
+  }
+
+  .header h1 {
+    font-size: 28px;
+  }
+
+  .service-list {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* =========================
+   MOBILE RESPONSIVENESS
+========================= */
+
+@media (max-width: 650px) {
+  .navbar {
+    flex-direction: column;
+    gap: 15px;
+    padding: 18px 12px;
+  }
+
+  .nav-logo {
+    font-size: 19px;
+  }
+
+  .nav-links {
+    width: 100%;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 18px;
+  }
+
+  .nav-links a {
+    font-size: 13px;
+  }
+
+  .home-container {
+    padding: 0 14px;
+    margin: 15px auto;
+  }
+
+  .header {
+    padding: 35px 16px;
+    border-radius: 12px;
+  }
+
+  .header h1 {
+    font-size: 25px;
+  }
+
+  .header p {
+    font-size: 14px;
+  }
+
+  .search-box {
+    gap: 10px;
+  }
+
+  .search-box input {
+    font-size: 14px;
+    padding: 13px 12px;
+  }
+
+  .search-box input::placeholder {
+    font-size: 12px;
+  }
+
+  .search-box button {
+    padding: 13px 18px;
+    font-size: 14px;
+  }
+
+  .explore-section {
+    padding: 25px 0;
+  }
+
+  .explore-section h2 {
+    font-size: 21px;
+  }
+
+  .categories {
+    gap: 9px;
+  }
+
+  .categories button {
+    padding: 9px 15px;
+    font-size: 13px;
+  }
+
+  .service-card {
+    padding: 20px;
+  }
+
+  .service-card h3 {
+    font-size: 17px;
+  }
+
+  .service-card button,
+  .request-button {
+    max-width: 100%;
+  }
+
+  .footer {
+    margin-top: 20px;
+  }
+}
+
+/* =========================
+   SMALL MOBILE SCREENS
+========================= */
+
+@media (max-width: 380px) {
+  .search-box {
+    flex-direction: column;
+  }
+
+  .search-box button {
+    width: 100%;
+  }
+
+  .nav-links {
+    gap: 12px;
+  }
+
+  .nav-links a {
+    font-size: 12px;
+  }
+}
