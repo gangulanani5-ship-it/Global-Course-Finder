@@ -41,6 +41,48 @@ const services = [
         price: 4000,
         duration: "1-2 weeks",
         country: "USA, UK, Australia"
+    },
+    {
+        id: 4,
+        name: "Scholarship Assistance",
+        category: "Scholarships",
+        description: "Get guidance to find and apply for scholarships at international universities.",
+        features: [
+            "Scholarship search",
+            "Eligibility guidance",
+            "Application assistance"
+        ],
+        price: 2500,
+        duration: "1-2 weeks",
+        country: "USA, UK, Canada, Australia"
+    },
+    {
+        id: 5,
+        name: "Education Loan Guidance",
+        category: "Financial Guidance",
+        description: "Understand education loan options and documentation for studying abroad.",
+        features: [
+            "Loan option guidance",
+            "Document checklist",
+            "Application support"
+        ],
+        price: 2000,
+        duration: "1 week",
+        country: "All countries"
+    },
+    {
+        id: 6,
+        name: "University Shortlisting",
+        category: "Admissions",
+        description: "Find suitable universities based on your academic profile and preferences.",
+        features: [
+            "Profile evaluation",
+            "University recommendations",
+            "Course selection guidance"
+        ],
+        price: 3500,
+        duration: "1-2 weeks",
+        country: "USA, UK, Canada, Australia"
     }
 ];
 
