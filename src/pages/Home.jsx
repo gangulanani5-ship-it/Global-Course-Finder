@@ -1,81 +1,118 @@
+
 import { useState } from "react";
 import { useNavigate } from "react-router-dom";
-import services from "../data/services";
 import Footer from "../components/Footer";
+import courses from "../data/courses.js";
 
 function Home() {
     const navigate = useNavigate();
     const [search, setSearch] = useState("");
-    const [category, setCategory] = useState("All");
 
-    const categories = ["All", ...new Set(services.map(service => service.category))];
+    const destinations = [
+        "USA",
+        "UK",
+        "Canada",
+        "Australia",
+        "Germany"
+    ];
 
-    const filteredServices = services.filter(service => {
-        const matchesSearch = service.name.toLowerCase().includes(search.toLowerCase());
-        const matchesCategory = category === "All" || service.category === category;
+    // Display the first 3 actual courses from courses.js
+    const popularCourses = courses.slice(0, 3);
 
-        return matchesSearch && matchesCategory;
-    });
+    const handleSearch = () => {
+        navigate("/explore", {
+            state: { search }
+        });
+    };
 
     return (
         <div className="home-container">
+
             <header className="header">
-                <h1>Overseas Study</h1>
-                <p>Your journey to international education starts here.</p>
-                <p className="service-count">
-                    Explore {services.length} services to plan your study abroad journey.
+                <h1>Global Course Finder</h1>
+
+                <p>
+                    Discover courses and universities for your
+                    international education journey.
                 </p>
-                <p className="category-summary">
-                    Categories: {categories.filter(item => item !== "All").join(" • ")}
-                </p>
+
+                <div className="search-box">
+                    <input
+                        type="text"
+                        placeholder="Search courses or universities..."
+                        value={search}
+                        onChange={(e) => setSearch(e.target.value)}
+                        onKeyDown={(e) => {
+                            if (e.key === "Enter") {
+                                handleSearch();
+                            }
+                        }}
+                    />
+
+                    <button onClick={handleSearch}>
+                        Search
+                    </button>
+                </div>
             </header>
 
             <section className="explore-section">
-                <h2>Explore Our Services</h2>
-
-                <input
-                    type="text"
-                    placeholder="Search services..."
-                    value={search}
-                    onChange={(e) => setSearch(e.target.value)}
-                />
+                <h2>Explore Study Destinations</h2>
 
                 <div className="categories">
-                    {categories.map(item => (
+                    {destinations.map((country) => (
                         <button
-                            key={item}
-                            className={category === item ? "active" : ""}
-                            onClick={() => setCategory(item)}
+                            key={country}
+                            onClick={() =>
+                                navigate("/explore", {
+                                    state: { search: country }
+                                })
+                            }
                         >
-                            {item}
+                            {country}
                         </button>
                     ))}
                 </div>
+            </section>
+
+            <section className="explore-section">
+                <h2>Popular Courses</h2>
 
                 <div className="service-list">
-                    {filteredServices.length > 0 ? (
-                        filteredServices.map(service => (
-                            <div
-                                className="service-card"
-                                key={service.id}
-                                onClick={() => navigate(`/details/${service.id}`)}
-                                style={{ cursor: "pointer" }}
+                    {popularCourses.map((course) => (
+                        <div className="service-card" key={course.id}>
+                            <h3>{course.name}</h3>
+
+                            <p>{course.university}</p>
+
+                            <p>
+                                Duration: {course.duration}
+                            </p>
+
+                            <p>
+                                Study Destination: {course.country}
+                            </p>
+
+                            <button
+                                onClick={() =>
+                                    navigate(`/details/${course.id}`)
+                                }
                             >
-                                <h3>
-                                    <span className="service-icon">{service.icon}</span>
-                                    {service.name}
-                                </h3>
-                                <p>{service.description}</p>
-                                <p>Category: {service.category}</p>
-                                <h4>₹{service.price}</h4>
-                            </div>
-                        ))
-                    ) : (
-                        <p className="no-results">No services found. Try another search.</p>
-                    )}
+                                View Details
+                            </button>
+                        </div>
+                    ))}
                 </div>
+
+                <button
+                    className="request-button"
+                    onClick={() => navigate("/explore")}
+                >
+                    Explore All Courses
+                </button>
             </section>
+
             <Footer />
+
         </div>
     );
 }

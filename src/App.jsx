@@ -1,19 +1,22 @@
 
 import { BrowserRouter, Routes, Route } from "react-router-dom";
-
+import "./App.css";
 import Home from "./pages/Home";
-import Details from "./pages/Details";
-import Request from "./pages/Request";
-import Confirmation from "./pages/Confirmation";
+import Explore from "./pages/Explore";
+import CourseDetails from "./pages/CourseDetails";
+import Shortlist from "./pages/Shortlist";
+import Navbar from "./components/Navbar";
 
 function App() {
     return (
         <BrowserRouter>
+            <Navbar />
+
             <Routes>
                 <Route path="/" element={<Home />} />
-                <Route path="/details/:id" element={<Details />} />
-                <Route path="/request/:id" element={<Request />} />
-                <Route path="/confirmation" element={<Confirmation />} />
+                <Route path="/explore" element={<Explore />} />
+                <Route path="/details/:id" element={<CourseDetails />} />
+                <Route path="/shortlist" element={<Shortlist />} />
             </Routes>
         </BrowserRouter>
     );

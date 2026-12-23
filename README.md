@@ -1,21 +1,31 @@
-# Overseas Study
+# Global Course Finder
 
-A responsive React web application that helps students explore overseas education services and submit study-related enquiries.
+A responsive React application that helps students explore postgraduate courses and universities across international study destinations.
 
 ## Project Overview
 
-Overseas Study is a frontend demonstration project designed to simplify the process of exploring overseas education assistance services. Users can browse available services, view details, and submit enquiries through a validated request form.
+Global Course Finder is a frontend application developed as part of a Mobile App Development assessment. It allows students to search for courses, explore universities, view course information and save interesting courses to a personal shortlist.
+
+The application uses publicly available university information and official university website links.
 
 ## Features
 
-- Browse six overseas education services.
-- Search services by name.
-- Filter services by category.
-- View detailed service information, pricing, and duration.
-- Submit service enquiries using a validated form.
-- Display a confirmation page after successful submission.
-- Navigate between pages using back buttons.
+- Browse postgraduate courses from international universities.
+- Search courses by course name, university or country.
+- Filter courses by study destination.
+- View detailed course information.
+- Check course duration, tuition fees and eligibility requirements.
+- Visit official university websites for additional information.
+- Add courses to a shortlist.
+- Remove courses from the shortlist.
+- Save shortlisted courses using browser localStorage.
 - Responsive design for mobile and desktop screens.
+
+## Study Destinations
+
+- United Kingdom
+- Australia
+- Canada
 
 ## Technologies Used
 
@@ -26,6 +36,7 @@ Overseas Study is a frontend demonstration project designed to simplify the proc
 - React Router DOM
 - Vite
 - npm
+- Browser localStorage
 
 ## Project Structure
 
@@ -34,14 +45,16 @@ OverseasStudy/
 ├── public/
 ├── src/
 │   ├── components/
-│   │   └── BackButton.jsx
+│   │   ├── BackButton.jsx
+│   │   ├── Footer.jsx
+│   │   └── Navbar.jsx
 │   ├── data/
-│   │   └── services.js
+│   │   └── courses.js
 │   ├── pages/
 │   │   ├── Home.jsx
-│   │   ├── Details.jsx
-│   │   ├── Request.jsx
-│   │   └── Confirmation.jsx
+│   │   ├── Explore.jsx
+│   │   ├── CourseDetails.jsx
+│   │   └── Shortlist.jsx
 │   ├── App.jsx
 │   ├── App.css
 │   ├── index.css
@@ -87,28 +100,27 @@ http://localhost:5173/
 
 ## Application Flow
 
-Home → Service Details → Service Request → Confirmation
+Home → Explore Courses → Course Details → My Shortlist
+
+
+## Data Sources
+
+Course information is based on publicly available information from official university websites.
+
+- [University of Birmingham](https://www.birmingham.ac.uk/)
+- [University of Melbourne](https://study.unimelb.edu.au/)
+- [University of Toronto](https://mscac.utoronto.ca/)
+- [University of Alberta](https://www.ualberta.ca/)
+
+Students should verify the latest tuition fees, admission requirements and course information directly with the respective universities.
+
 
 ## Project Scope
 
-This is a frontend demonstration project using fictional service data. It does not include a backend, database, live booking, or payment integration.
+This is a frontend demonstration application. It does not include a backend, database, authentication, payment processing or live university admission services.
+
+Shortlisted courses are stored locally in the user's browser using localStorage.
 
 ## Developer
 
-Developed as a React.js frontend project.
-
-
-## Screenshots
-
-### Home Page
-![Home Page](screenshots/home.png)
-
-### Service Details
-![Service Details](screenshots/details.png)
-
-### Service Request
-![Service Request](screenshots/request.png)
-
-### Confirmation Page
-![Confirmation](screenshots/confirmation.png)
-
+Developed using React.js as part of a Mobile App Development selection assessment.
