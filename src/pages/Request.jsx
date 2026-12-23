@@ -3,6 +3,7 @@ import { useState } from "react";
 import { useParams, useNavigate } from "react-router-dom";
 import services from "../data/services";
 import BackButton from "../components/BackButton";
+import Footer from "../components/Footer";
 
 function Request() {
     const { id } = useParams();
@@ -135,6 +136,7 @@ function Request() {
                     Back to Details
                 </button>
             </section>
+            <Footer />
         </div>
     );
 }

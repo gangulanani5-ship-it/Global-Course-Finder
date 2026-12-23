@@ -1,6 +1,7 @@
 
 import { useLocation, useNavigate } from "react-router-dom";
 import BackButton from "../components/BackButton";
+import Footer from "../components/Footer";
 
 function Confirmation() {
     const location = useLocation();
@@ -42,6 +43,7 @@ function Confirmation() {
                     Back to Home
                 </button>
             </section>
+            <Footer />
         </div>
     );
 }

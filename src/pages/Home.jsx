@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { useNavigate } from "react-router-dom";
 import services from "../data/services";
+import Footer from "../components/Footer";
 
 function Home() {
     const navigate = useNavigate();
@@ -21,6 +22,12 @@ function Home() {
             <header className="header">
                 <h1>Overseas Study</h1>
                 <p>Your journey to international education starts here.</p>
+                <p className="service-count">
+                    Explore {services.length} services to plan your study abroad journey.
+                </p>
+                <p className="category-summary">
+                    Categories: {categories.filter(item => item !== "All").join(" • ")}
+                </p>
             </header>
 
             <section className="explore-section">
@@ -54,7 +61,10 @@ function Home() {
                                 onClick={() => navigate(`/details/${service.id}`)}
                                 style={{ cursor: "pointer" }}
                             >
-                                <h3>{service.name}</h3>
+                                <h3>
+                                    <span className="service-icon">{service.icon}</span>
+                                    {service.name}
+                                </h3>
                                 <p>{service.description}</p>
                                 <p>Category: {service.category}</p>
                                 <h4>₹{service.price}</h4>
@@ -65,6 +75,7 @@ function Home() {
                     )}
                 </div>
             </section>
+            <Footer />
         </div>
     );
 }

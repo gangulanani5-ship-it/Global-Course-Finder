@@ -2,6 +2,7 @@
 const services = [
     {
         id: 1,
+        icon: "🎓",
         name: "University Admission Assistance",
         category: "Admissions",
         description: "Get guidance to find and apply to universities abroad.",
@@ -16,6 +17,7 @@ const services = [
     },
     {
         id: 2,
+        icon: "📚",
         name: "IELTS Preparation",
         category: "Test Preparation",
         description: "Improve your English skills with expert preparation guidance.",
@@ -30,6 +32,7 @@ const services = [
     },
     {
         id: 3,
+        icon: "✈️",
         name: "Visa Guidance",
         category: "Visa",
         description: "Get help understanding student visa application requirements.",
@@ -44,6 +47,7 @@ const services = [
     },
     {
         id: 4,
+        icon: "🏆",
         name: "Scholarship Assistance",
         category: "Scholarships",
         description: "Get guidance to find and apply for scholarships at international universities.",
@@ -58,6 +62,7 @@ const services = [
     },
     {
         id: 5,
+        icon: "💰",
         name: "Education Loan Guidance",
         category: "Financial Guidance",
         description: "Understand education loan options and documentation for studying abroad.",
@@ -72,6 +77,7 @@ const services = [
     },
     {
         id: 6,
+        icon: "🏫",
         name: "University Shortlisting",
         category: "Admissions",
         description: "Find suitable universities based on your academic profile and preferences.",

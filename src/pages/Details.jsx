@@ -2,6 +2,7 @@
 import { useParams, useNavigate } from "react-router-dom";
 import services from "../data/services";
 import BackButton from "../components/BackButton";
+import Footer from "../components/Footer";
 
 function Details() {
     const { id } = useParams();
@@ -58,6 +59,7 @@ function Details() {
                     Back to Services
                 </button>
             </section>
+            <Footer />
         </div>
     );
 }
