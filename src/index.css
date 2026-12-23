@@ -1,0 +1,308 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f7fb;
+  color: #1e293b;
+}
+
+button, input {
+  font: inherit;
+}
+
+.home-container {
+  width: 100%;
+  max-width: 600px;
+  min-height: 100vh;
+  margin: auto;
+  background: white;
+}
+
+.header {
+  background: #173b70;
+  color: white;
+  padding: 30px 20px;
+  border-radius: 0 0 20px 20px;
+}
+
+.header h1 {
+  font-size: 27px;
+  margin-bottom: 10px;
+}
+
+.header p {
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.explore-section {
+  padding: 22px 18px;
+}
+
+.explore-section h2 {
+  margin-bottom: 18px;
+  font-size: 21px;
+}
+
+.explore-section input {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  margin-bottom: 16px;
+  outline: none;
+}
+
+.categories {
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+  padding-bottom: 15px;
+}
+
+.categories button {
+  padding: 9px 14px;
+  border: 1px solid #173b70;
+  border-radius: 20px;
+  background: white;
+  color: #173b70;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.categories button.active {
+  background: #173b70;
+  color: white;
+}
+
+.service-list {
+  display: grid;
+  gap: 15px;
+}
+
+.service-card {
+  padding: 18px;
+  border: 1px solid #e2e8f0;
+  border-radius: 13px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.05);
+}
+
+.service-card h3 {
+  font-size: 17px;
+  margin-bottom: 10px;
+  color: #173b70;
+}
+
+.service-card p {
+  font-size: 14px;
+  line-height: 1.5;
+  margin-bottom: 8px;
+  color: #64748b;
+}
+
+.service-card h4 {
+  color: #15803d;
+  margin-top: 10px;
+}
+
+.no-results {
+  text-align: center;
+  padding: 25px 10px;
+  color: #dc2626;
+}
+
+@media (max-width: 400px) {
+  .header h1 {
+    font-size: 23px;
+  }
+}
+
+
+/* Request and Back Buttons */
+
+.request-button {
+  width: 100%;
+  padding: 14px;
+  margin-top: 18px;
+  background: #173b70;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.request-button:hover {
+  background: #24569a;
+}
+
+.back-button {
+  width: 100%;
+  padding: 13px;
+  margin-top: 12px;
+  background: #e2e8f0;
+  color: #173b70;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+/* Request Form */
+
+form {
+  margin-top: 20px;
+}
+
+form label {
+  display: block;
+  margin-top: 15px;
+  margin-bottom: 7px;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+form input {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #cbd5e1;
+  border-radius: 9px;
+  outline: none;
+}
+
+form input:focus {
+  border-color: #173b70;
+}
+
+
+/* Improved Home Page Design */
+
+.header {
+  background: linear-gradient(135deg, #173b70, #2563a6);
+  padding: 35px 22px;
+}
+
+.header h1 {
+  font-size: 28px;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+}
+
+.header p {
+  margin-top: 8px;
+  color: #e2e8f0;
+  line-height: 1.6;
+}
+
+.explore-section h2 {
+  color: #173b70;
+  font-weight: 700;
+}
+
+.service-card {
+  background: #ffffff;
+  border: 1px solid #dce5f0;
+  border-radius: 14px;
+  padding: 20px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 18px rgba(23, 59, 112, 0.12);
+}
+
+.service-card h3 {
+  line-height: 1.4;
+}
+
+.service-card h4 {
+  font-size: 18px;
+}
+
+.categories button {
+  transition: background 0.2s ease;
+}
+
+.service-card:focus-visible,
+.categories button:focus-visible {
+  outline: 3px solid #60a5fa;
+  outline-offset: 3px;
+}
+
+
+/* Service Details Styling */
+
+.details-heading {
+  margin-top: 25px;
+  margin-bottom: 12px;
+  color: #173b70;
+}
+
+.features-list {
+  background: #f1f5f9;
+  padding: 15px;
+  border-radius: 12px;
+  margin: 12px 0 20px;
+}
+
+.features-list p {
+  margin-bottom: 12px;
+  color: #334155;
+  font-size: 15px;
+}
+
+.features-list p:last-child {
+  margin-bottom: 0;
+}
+
+.features-list span {
+  color: #15803d;
+  font-weight: bold;
+  margin-right: 6px;
+}
+
+.request-button,
+.back-button {
+  display: block;
+  width: 100%;
+  margin-top: 15px;
+}
+
+.error-message {
+  color: #dc2626;
+  font-size: 13px;
+  margin-top: 5px;
+  margin-bottom: 8px;
+}
+
+.top-back-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  margin: 12px 0 0 16px;
+  padding: 0;
+  background: #f1f5f9;
+  border: none;
+  border-radius: 50%;
+  color: #173b70;
+  font-size: 26px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.top-back-button:hover {
+  background: #dbeafe;
+}
+
+
+
+
