@@ -102,6 +102,24 @@ http://localhost:5173/
 
 Home → Explore Courses → Course Details → My Shortlist
 
+## Application Screenshots
+
+### 1. Home Page
+
+![Home Page](screenshots/home.png)
+
+### 2. Explore Courses
+
+![Explore Courses](screenshots/explore.png)
+
+### 3. Course Details
+
+![Course Details](screenshots/coursedetails.png)
+
+### 4. My Shortlist
+
+![My Shortlist](screenshots/shortlisted.png)
+
 ## Data Sources
 
 Course information is based on publicly available information from official university websites.
